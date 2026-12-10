@@ -5,7 +5,7 @@ metadata:
   namespace: devops-psu
   labels:
     app: devops-psu
-    release-date: initial
+    release-date: s1796915182
 spec:
   replicas: 1
   selector:
@@ -15,11 +15,11 @@ spec:
     metadata:
       labels:
         app: devops-psu
-        release-date: initial
+        release-date: s1796915182
     spec:
       containers:
         - name: devops-psu-server
-          image: chirkovegorchikk/devops-psu:latest
+          image: chirkovegorchikk/devops-psu:bb02aec5ba6b3e79115e3aaa1d49776b2e474616
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8000
